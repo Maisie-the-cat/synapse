@@ -15,8 +15,7 @@
 
 CREATE TABLE IF NOT EXISTS room_aliases(
     room_alias VARCHAR(150) NOT NULL,
-    room_id VARCHAR(150) NOT NULL,
-    UNIQUE (room_alias)
+    room_id VARCHAR(150) NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS room_alias_servers(
