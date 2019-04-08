@@ -1,1 +1,1 @@
-Remove legacy tables detailed in #1830.
+Remove a number of unused tables from the database schema.
