@@ -1,1 +1,1 @@
-Add `@cancellable` decorator, for use on endpoint methods that can be cancelled when clients disconnect.
+Log status code of cancelled requests as 499 and avoid logging stack traces for them.
