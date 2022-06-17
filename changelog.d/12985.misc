@@ -1,1 +1,1 @@
-Add type annotations to `tests.state.test_v2`.
+Add type hints to tests.
