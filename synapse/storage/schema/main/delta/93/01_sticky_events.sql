@@ -11,10 +11,9 @@
 -- See the GNU Affero General Public License for more details:
 -- <https://www.gnu.org/licenses/agpl-3.0.html>.
 
-CREATE SEQUENCE IF NOT EXISTS sticky_events_seq;
-
 CREATE TABLE IF NOT EXISTS sticky_events(
-  id BIGINT PRIMARY KEY DEFAULT nextval('sticky_events_seq'),
+  stream_id INTEGER NOT NULL PRIMARY KEY,
+  instance_name TEXT NOT NULL,
   room_id TEXT NOT NULL,
   event_id TEXT NOT NULL,
   sender TEXT NOT NULL,
